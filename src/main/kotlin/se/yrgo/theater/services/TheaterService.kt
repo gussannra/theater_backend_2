@@ -48,7 +48,6 @@ class TheaterService {
             }
         }
 
-        // TODO: or throw exception
         return null
     }
 }
