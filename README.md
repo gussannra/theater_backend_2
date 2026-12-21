@@ -20,6 +20,7 @@ Maven (wrapper included in the repository)
 ## Test functionality
 1. Start the system using the instructions above.
 2. Open application in your browser: http://localhost:8080/bootstrap
+   - initializes data and shows booking page
 3. Select seat number and row
 4. Click Check Availability
 
